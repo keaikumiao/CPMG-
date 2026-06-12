@@ -1,0 +1,11 @@
+# 数据文件
+原始数据/
+二者比例/
+
+# Notebook 输出缓存
+*.cache
+
+# macOS
+.DS_Store
+__pycache__/
+*.pyc
